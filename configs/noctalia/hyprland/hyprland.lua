@@ -14,5 +14,3 @@ hl.bind("CTRL + SHIFT + PAGE_UP", hl.dsp.send_shortcut({
   window = "class:^(vesktop)$",
 }), { desc = "Vesktop mute" })
 
--- For Noctalia Color templates
-require("noctalia").apply_theme()

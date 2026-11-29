@@ -48,7 +48,11 @@
       telescope = {
         enable = true;
         keymaps = {
-          "<leader>ff" = {
+           "<leader>ff" = {
+            action = "find_files";
+            options.desc = "Find files";
+          };
+          "<leader> " = {
             action = "find_files";
             options.desc = "Find files";
           };
