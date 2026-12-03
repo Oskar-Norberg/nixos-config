@@ -31,6 +31,10 @@ hl.bind(conf.mainMod .. " + D", hl.dsp.exec_cmd(conf.discord))
 hl.bind(conf.mainMod .. " + I", hl.dsp.exec_cmd(conf.editor))
 hl.bind(conf.mainMod .. " + B", hl.dsp.exec_cmd(conf.browser))
 
+hl.bind("CTRL + SHIFT + Page_Up",
+    hl.dsp.exec_cmd(conf.discordMuteCommand),
+    { description = "Vesktop mute" })
+
 -- Close Window
 hl.bind(conf.mainMod .. " + Q", hl.dsp.window.close())
 

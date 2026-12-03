@@ -99,3 +99,5 @@ hl.window_rule({
     border_size = 3,
 })
 
+-- For Noctalia Color templates
+require("noctalia").apply_theme()
