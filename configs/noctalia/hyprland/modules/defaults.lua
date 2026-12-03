@@ -1,7 +1,7 @@
 return {
     terminal    = "kitty",
     fileManager = "kitty -e yazi",
-    discord     = "vesktop",
+    discord     = "flatpak run dev.vencord.Vesktop",
     browser     = "librewolf",
     editor      = "codium",
 

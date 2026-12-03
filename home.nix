@@ -5,7 +5,6 @@
   home.homeDirectory = "/home/ringo";
   home.stateVersion = "26.05"; # Please read the comment before changing.
 
-  # home.file.".config/hypr/hyprland.conf".source = ./hyprland.conf # Manage dotfiles without nix syntax
   imports = [
     ./helpers/unfree.nix
 
@@ -36,6 +35,11 @@
     ./home/networking.nix
     ./home/backups.nix
   ];
+
+  services.flatpak = {
+    enable = true;
+    update.onActivation = true;
+  };
 
   programs.home-manager.enable = true;
 }

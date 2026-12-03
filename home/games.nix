@@ -10,6 +10,7 @@
   home.packages = with pkgs; [
     xivlauncher
     deadlock-mod-manager
+    r2modman
   ];
 
     programs.prismlauncher = {

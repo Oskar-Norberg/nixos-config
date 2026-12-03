@@ -1,5 +1,9 @@
 {config, pkgs, ...}:
 
 {
-	programs.vesktop.enable = true;
+  services.flatpak = {
+    # Vesktop
+    packages = [ "dev.vencord.Vesktop" ];
+  };
 }
+
