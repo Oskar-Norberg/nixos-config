@@ -5,3 +5,6 @@ require("modules.looknfeel")
 require("modules.windowing")
 
 require("modules.autostart")
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()
