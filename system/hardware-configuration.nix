@@ -19,7 +19,7 @@
     };
 
   fileSystems."/boot/efi" =
-    { device = "/dev/disk/by-uuid/3636-E5A9";
+    { device = "/dev/disk/by-uuid/342D-3C9C";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };

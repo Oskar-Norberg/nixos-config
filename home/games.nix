@@ -8,9 +8,12 @@
   ];
 
   home.packages = with pkgs; [
-    xivlauncher
     deadlock-mod-manager
     r2modman
+    waywall
+    ninjabrain-bot
+
+    temurin-bin-21
   ];
 
     programs.prismlauncher = {
