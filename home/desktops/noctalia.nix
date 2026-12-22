@@ -58,17 +58,27 @@ in
   };
 
   # --- Default Apps ---
+  xdg.desktopEntries.yazi-kitty = {
+    name = "Yazi";
+    exec = "kitty -e yazi %u";
+    terminal = false;
+    mimeType = [ "inode/directory" ];
+    noDisplay = true;
+  };
+
   xdg.configFile."mimeapps.list".force = true;
   xdg.mimeApps = {
     enable = true;
-    defaultApplications = lib.genAttrs [
-      "image/png"
-      "image/jpeg"
-      "image/gif"
-      "image/webp"
-      "image/bmp"
-      "image/tiff"
-      "image/svg+xml"
-    ] (_: "imv.desktop");
+    defaultApplications =
+      lib.genAttrs [
+        "image/png" 
+        "image/jpeg" 
+        "image/gif" 
+        "image/webp"
+        "image/bmp"
+        "image/tiff"
+        "image/svg+xml"
+      ] (_: "imv.desktop")
+      // { "inode/directory" = "yazi-kitty.desktop"; };
   };
 }

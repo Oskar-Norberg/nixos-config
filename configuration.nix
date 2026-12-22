@@ -12,6 +12,7 @@
       ./system/utilities.nix
 
       ./system/hardware-configuration.nix
+      ./system/security.nix
       ./system/bluetooth.nix
       ./system/memory.nix
       ./system/generic-linux.nix
